@@ -1,0 +1,38 @@
+{
+  "mcpServers": {
+    "ticktick": {
+      "command": "ticktick-sdk",
+      "args": ["server"],
+      "env": {
+        "TICKTICK_CLIENT_ID": "",
+        "TICKTICK_CLIENT_SECRET": "",
+        "TICKTICK_ACCESS_TOKEN": ""
+      }
+    },
+    "obsidian": {
+      "command": "npx",
+      "args": ["obsidian-mcp"],
+      "env": {
+        "OBSIDIAN_API_KEY": "YOUR_API_KEY"
+      }
+    },
+    "ori": {
+      "command": "npx",
+      "args": ["ori-memory", "mcp"],
+      "env": {}
+    },
+    "qmd": {
+      "command": "npx",
+      "args": ["@tobilu/qmd", "mcp"],
+      "env": {}
+    },
+    "letterboxd": {
+      "command": "node",
+      "args": ["path/to/letterboxd-mcp/index.js", "--mode=stdio"],
+      "env": {
+        "LETTERBOXD_USERNAME": "",
+        "LETTERBOXD_PASSWORD": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(date *)",
+      "Bash(gws *)",
+      "Bash(node fetch-page.js *)"
+    ]
+  }
+}

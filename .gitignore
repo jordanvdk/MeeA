@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Secrets and local config
+.env
+.mcp.json
+USER.md
+
+# Logs
+bot.log
+*.log
+
+# Personal data directories
+Vault/Journal/
+Vault/People/
+Vault/Projects/
+Vault/Content/
+Vault/Health/
+Vault/Hobbies/
+Vault/Ideas/
+Vault/MeeA/Memories/
+Vault/MeeA/Observations/
+Vault/Dashboard.md
+Work/
+
+# Ori personal data
+ori-vault/inbox/*.md
+!ori-vault/inbox/.gitkeep
+ori-vault/notes/*.md
+!ori-vault/notes/.gitkeep
+ori-vault/ops/.history/
+ori-vault/ops/access.jsonl
+ori-vault/ops/promote.log
+ori-vault/ops/observations/*.md
+!ori-vault/ops/observations/.gitkeep
+ori-vault/ops/sessions/*.md
+!ori-vault/ops/sessions/.gitkeep
+ori-vault/.ori/
+
+# Reports and sessions (personal)
+reports/*.md
+!reports/.gitkeep
+sessions/*.md
+!sessions/.gitkeep
+
+# State
+state/
+
+# Misc
+download.html
+.claude/settings.local.json

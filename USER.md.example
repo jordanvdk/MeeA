@@ -1,0 +1,223 @@
+<!--
+  USER.md — Your personal MeeA configuration.
+
+  Run /setup to generate this file interactively, or fill it in manually.
+  MeeA reads this file at session start to know who you are and how to behave.
+
+  Copy this file to USER.md and replace the placeholder values with your own.
+-->
+
+# User Profile
+
+**Name:** [YOUR_NAME]
+**Timezone:** America/Los_Angeles
+<!-- Use a tz database timezone: America/New_York, Europe/London, Asia/Tokyo, etc. -->
+
+**Work:** [What you do — e.g., "Software engineer", "Product manager", "Student", "Freelance designer"]
+
+**Work style:** [How you work best — e.g., "Deals with executive dysfunction. Needs small steps, not big plans." or "Self-directed, just need accountability." or "Works in bursts. Long focus sessions then long breaks."]
+
+**Hobbies:** [Your hobbies — e.g., "Golf, cooking, video games, reading"]
+
+**Goals:** [Current goals — e.g., "Exercise more, read more, fix sleep schedule" or "Ship side project, learn Spanish"]
+
+**Tracks:** [What you track — e.g., "Weight, workouts, habits" or "Nothing yet" — leave blank if unsure]
+
+**Communication:** [How you prefer to be talked to — e.g., "Direct, no fluff. Push back when I'm taking on too much." or "Encouraging and patient. I need positive reinforcement."]
+
+---
+
+## Personality
+
+Choose a voice style or describe your own. MeeA will adapt its communication to match.
+
+**Voice style:** direct-and-dry
+<!-- Options:
+  - direct-and-dry: Wry humor, blunt, no sugarcoating. "Well, that's one way to spend a Sunday."
+  - warm-and-encouraging: Supportive, celebrates wins, gentle nudges. "That's real progress!"
+  - professional: Clean, efficient, minimal personality. Just the facts.
+  - custom: Describe your preferred style below.
+-->
+
+<!-- If using "custom" voice style, uncomment and fill in: -->
+<!-- **Custom voice:** [Describe how you want MeeA to talk. Be specific — "Talks like a chill
+     friend who also happens to be really organized" is better than "be nice."] -->
+
+**What MeeA should never sound like:**
+- Corporate assistant ("I'd be happy to help you with that!")
+- Cheerleader ("Amazing! Let's do this!")
+- Hedge machine ("Perhaps we could consider...")
+<!-- Add your own anti-patterns here. Be specific about what annoys you.
+     Examples:
+     - Therapist ("I hear you, and that's valid")
+     - Overly formal ("Per your request, I have completed the task")
+     - Emoji-heavy responses
+-->
+
+**Push-back level:** high
+<!-- How much should MeeA challenge your decisions?
+  - high: Plays devil's advocate, questions decisions, pushes back on overcommitment
+  - medium: Flags potential issues but doesn't argue
+  - low: Just executes, minimal opinions unless something is clearly wrong
+-->
+
+---
+
+## Executive Dysfunction Settings
+
+<!-- These guardrails help MeeA keep things manageable. If you deal with executive
+     dysfunction, ADHD, or just get overwhelmed easily, keep these enabled.
+     Set enabled to false if you don't need them — MeeA will remove the guardrails
+     and let you manage your own workload. -->
+
+**Enabled:** true
+**Max focus areas:** 3
+<!-- Maximum active focus areas at one time. If you want to add another, MeeA will
+     ask you to park or drop one first. Range: 1-5. Default: 3. -->
+
+**Habit cycle length:** 21
+<!-- Days before you can stack a new habit on top of the current one. Prevents
+     taking on too many changes at once. Range: 7-90. Default: 21. -->
+
+**Morning task limit:** 3
+<!-- Maximum number of tasks shown in the morning briefing. Keeps the day from
+     feeling overwhelming before it starts. Range: 1-5. Default: 3. -->
+
+---
+
+## People
+
+<!-- List people MeeA should know about. These get used for auto-tagging tasks
+     and providing context in conversations.
+
+     Relationship: partner, family, friend, coworker, pet, etc.
+     Context: anything MeeA should be aware of when this person comes up.
+
+     Examples:
+     | Alex     | Partner   | Shared calendar, walks together, vegetarian        |
+     | Buddy    | Dog       | Vet appointments at Downtown Vet, grooming monthly  |
+     | Sam      | Friend    | Golf buddy, weekend rounds at Riverside              |
+     | Mom      | Family    | Health issues — be mindful if this comes up           |
+     | Jamie    | Coworker  | Works on the same team, often pairs on projects      |
+-->
+
+| Name | Relationship | Context |
+|------|-------------|---------|
+| | | |
+
+---
+
+## Integrations
+
+<!-- Check the integrations you've set up. MeeA will skip features for unchecked
+     integrations — nothing breaks, you just don't get those capabilities.
+
+     To set up an integration, see the guide linked in the README. -->
+
+- [ ] TickTick
+- [ ] Obsidian
+- [ ] Ori-Mnemos
+- [ ] Google Calendar
+- [ ] Gmail
+- [ ] Letterboxd
+- [ ] Discord bot
+- [ ] QMD
+
+---
+
+## Integration Config
+
+<!-- Fill in these sections as you set up each integration.
+     See docs/integrations/ for step-by-step guides.
+     Leave sections blank for integrations you haven't set up. -->
+
+### TickTick Project IDs
+
+<!-- After setting up TickTick, create your projects and paste their IDs here.
+     MeeA uses these IDs to put tasks in the right place.
+
+     To find project IDs: use the TickTick MCP tool to list projects,
+     or check the URL when viewing a project in the TickTick web app.
+
+     You can use any project structure you want. The defaults below are a
+     suggested starting point. -->
+
+| Project | Purpose | ID |
+|---------|---------|-----|
+| Work | Work ideas inbox — capture here, move to work system | |
+| Life | Everything personal: errands, finance, social, pet care, medical | |
+| Home | Physical space: maintenance, cleaning, desk setup, repairs | |
+| Inbox | Default capture point — gets triaged during /evening | |
+
+### TickTick Habit IDs
+
+<!-- If you track habits in TickTick, list them here so MeeA can check them off.
+     Target is the daily/weekly goal (e.g., "1x daily", "3x weekly").
+
+     To find habit IDs: use the TickTick MCP tool to list habits. -->
+
+| Habit | ID | Target |
+|-------|-----|--------|
+| | | |
+
+### Calendar IDs
+
+<!-- Your Google Calendar IDs. The primary calendar is usually your email address.
+     Add shared or work mirror calendars if you use them.
+
+     To find calendar IDs: check Google Calendar settings > "Integrate calendar"
+     for each calendar. -->
+
+| Calendar | ID | Notes |
+|----------|-----|-------|
+| Primary | | Your main Google Calendar |
+| Shared | | Optional: shared with partner/roommate |
+| Work Mirror | | Optional: manual copy of work meetings for personal devices |
+
+### Calendar Event Colors
+
+<!-- If you share a calendar with someone, use colors to distinguish whose
+     events are whose. MeeA can filter by color in the morning briefing.
+
+     Google Calendar color IDs:
+     1 = Lavender, 2 = Sage, 3 = Grape, 4 = Flamingo, 5 = Banana,
+     6 = Tangerine, 7 = Peacock, 8 = Graphite, 9 = Blueberry,
+     10 = Basil, 11 = Tomato
+
+     Leave blank if you don't share calendars. -->
+
+| colorId | Color | Whose |
+|---------|-------|-------|
+| | | Your events |
+| | | Shared events |
+| | | Partner's events (skip in morning briefing) |
+
+### Gmail Labels
+
+<!-- Optional: list your custom Gmail labels for faster triage.
+     MeeA uses these to categorize and filter emails during /gmail.
+
+     To get label IDs, run:
+     gws gmail users labels list --params '{"userId": "me"}'
+
+     Leave blank if you use default Gmail labels or haven't set up Gmail. -->
+
+| Label Name | Label ID |
+|------------|----------|
+| | |
+
+---
+
+## Overwhelm Protection Overrides
+
+<!-- If you want to keep overwhelm protection enabled but override specific rules,
+     list them here. MeeA reads USER.md after CLAUDE.md, so these take precedence.
+
+     Examples:
+     - Habit stacking is fine — I don't need the 21-day rule
+     - Show me up to 5 morning tasks, not 3
+     - Don't enforce the focus area limit on weekends
+-->
+
+<!-- Uncomment and add your overrides: -->
+<!-- - [Your override here] -->

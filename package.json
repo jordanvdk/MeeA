@@ -1,0 +1,22 @@
+{
+  "name": "meea",
+  "version": "1.0.0",
+  "description": "MeeA - Makes Everything Easier Assistant. A personal life organization system built on Claude Code.",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "setup": "echo 'Run claude in this directory and type /setup to get started'"
+  },
+  "keywords": ["claude-code", "ai-assistant", "life-organization", "executive-dysfunction"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.3.1",
+    "patchright": "^1.58.2"
+  }
+}
